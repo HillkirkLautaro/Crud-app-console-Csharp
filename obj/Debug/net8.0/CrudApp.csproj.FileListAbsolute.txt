@@ -1,0 +1,14 @@
+/home/lau/CrudApp/bin/Debug/net8.0/CrudApp
+/home/lau/CrudApp/bin/Debug/net8.0/CrudApp.deps.json
+/home/lau/CrudApp/bin/Debug/net8.0/CrudApp.runtimeconfig.json
+/home/lau/CrudApp/bin/Debug/net8.0/CrudApp.dll
+/home/lau/CrudApp/bin/Debug/net8.0/CrudApp.pdb
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.AssemblyInfoInputs.cache
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.AssemblyInfo.cs
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.csproj.CoreCompileInputs.cache
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.dll
+/home/lau/CrudApp/obj/Debug/net8.0/refint/CrudApp.dll
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.pdb
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.genruntimeconfig.cache
+/home/lau/CrudApp/obj/Debug/net8.0/ref/CrudApp.dll
