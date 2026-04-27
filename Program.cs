@@ -1,4 +1,5 @@
 ﻿using System;
+using System.IO;
 using System.Collections.Generic;
 
 class User
@@ -24,6 +25,7 @@ class Program
             Console.WriteLine("3. Update User");
             Console.WriteLine("4. Delete User");
             Console.WriteLine("5. Exit");
+            Console.WriteLine("6. Export to TXT");
             Console.Write("Select option: ");
 
             string option = Console.ReadLine();
@@ -44,6 +46,9 @@ class Program
                     break;
                 case "5":
                     return;
+                case "6":
+                    ExportToTxt();
+                    break;    
                 default:
                     Console.WriteLine("Invalid option");
                     Pause();
@@ -51,6 +56,51 @@ class Program
             }
         }
     }
+
+    static void ExportToTxt()
+{
+    Console.Clear();
+    Console.WriteLine("=== EXPORT USERS TO TXT ===");
+
+    string folderPath = "data";
+    string filePath = Path.Combine(folderPath, "users.txt");
+
+    try
+    {
+        // Crear carpeta si no existe
+        if (!Directory.Exists(folderPath))
+        {
+            Directory.CreateDirectory(folderPath);
+        }
+
+        using (StreamWriter writer = new StreamWriter(filePath))
+        {
+            if (users.Count == 0)
+            {
+                writer.WriteLine("No users found.");
+            }
+            else
+            {
+                foreach (var user in users)
+                {
+                    writer.WriteLine($"ID: {user.Id}");
+                    writer.WriteLine($"Name: {user.Name}");
+                    writer.WriteLine($"Email: {user.Email}");
+                    writer.WriteLine("------------------------");
+                }
+            }
+        }
+
+        Console.WriteLine($"Users exported successfully to: {filePath}");
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine("Error exporting file:");
+        Console.WriteLine(ex.Message);
+    }
+
+    Pause();
+}
 
     static void CreateUser()
     {
