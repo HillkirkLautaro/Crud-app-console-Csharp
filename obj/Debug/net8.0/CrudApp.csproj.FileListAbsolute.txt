@@ -12,3 +12,4 @@
 /home/lau/CrudApp/obj/Debug/net8.0/CrudApp.pdb
 /home/lau/CrudApp/obj/Debug/net8.0/CrudApp.genruntimeconfig.cache
 /home/lau/CrudApp/obj/Debug/net8.0/ref/CrudApp.dll
+/home/lau/CrudApp/obj/Debug/net8.0/CrudApp.sourcelink.json

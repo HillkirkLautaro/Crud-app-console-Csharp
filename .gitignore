@@ -1,0 +1,68 @@
+# Visual Studio
+.vs/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Auto-generated files
+*.generated.cs
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider
+.idea/
+*.sublime-workspace
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Dotnet Tools
+*.dotnet-tools.json
+
+# Backup & temporary files
+*~
+*.tmp
+*.temp
+*.log
+
+# Publish output
+publish/
+
+# Debugger files
+*.pdb
+
+# JetBrains Rider temporary files
+.idea/
+
+# Local history for VS Code
+.vscode/
+
+# MSBuild generated files
+project.assets.json
+*.g.props
+*.g.targets
+
+# User-specific files from Visual Studio Code
+.vscode/
+
+# ASP.NET temporary cache
+appsettings.Development.json
+
+# Package directories
+.nuget/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
